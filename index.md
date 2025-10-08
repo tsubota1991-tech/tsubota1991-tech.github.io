@@ -101,11 +101,10 @@ table thead th { background: #f8fafc; }
 ![Laravel](https://img.shields.io/badge/Laravel-10.x-FF2D20?logo=laravel)
 ![Docker](https://img.shields.io/badge/Docker-Dev-2496ED?logo=docker)
 
-- **狙い**：設計〜実装〜運用（Docker・Seeder）を一貫して形にし、**再現性と読みやすさ**をPR  
+- **概要**：管理画面で内容を設定できるアンケートフォームシステムを作成してます。
 - **構成**：フォーム → 画面 → 設問 → 選択肢 を**データ駆動**で管理（表示順・型・バリデーション）  
 - **運用**：Laravel実行環境構築、Seeder実行するとテスト用ユーザが設定されるので  
   　　   管理画面にログインしていただけると幸いです。  
-- **補足**：GitHub PagesはPHPが動かないため、**操作GIF** か **外部デモURL** を併記予定
 
 **スクリーンショット**
 - ![管理画面１](assets/img/画面1.png){: .screenshot }
