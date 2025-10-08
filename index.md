@@ -48,6 +48,7 @@ table thead th { background: #f8fafc; }
 - ★☆☆☆☆: 触れた程度
 
 #### Programming / Framework
+
 | 技術 | レベル | メモ |
 |---|---:|---|
 | C++ / MFC | ★★★★★ | パッケージ製品の改修業務で使用 |
@@ -57,6 +58,7 @@ table thead th { background: #f8fafc; }
 | COBOL | ★★☆☆☆ | 既存資産の解析・改修経験 |
 
 #### Database / Ops
+
 | 領域 | レベル | メモ |
 |---|---:|---|
 | SQLServer / SQL | ★★★★☆ | C++/MFC と合わせパッケージ改修で使用 |
