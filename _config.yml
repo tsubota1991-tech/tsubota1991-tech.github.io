@@ -3,12 +3,7 @@ description: 自身の経歴や成果のまとめ
 lang: ja
 
 remote_theme: pages-themes/cayman@v0.2.0
-plugins:
-  - jekyll-remote-theme
-
-# ← テーブルなどGFM拡張を有効化
+plugins: [jekyll-remote-theme]
 markdown: kramdown
-kramdown:
-  input: GFM
-
+kramdown: { input: GFM }
 timezone: Asia/Tokyo
