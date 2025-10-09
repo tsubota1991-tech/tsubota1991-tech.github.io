@@ -71,7 +71,8 @@ table thead th { background: #f8fafc; }
 | AWS / EC2 | ★★★☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
 | AWS / RDS | ★★★☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
 | AWS / S3 | ★★★☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
-
+| AWS / ロードバランサー | ★★☆☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
+| AWS / Auto Scaling | ★★☆☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
 ---
 
 # WORKS {#works}
