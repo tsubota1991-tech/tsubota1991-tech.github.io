@@ -52,8 +52,9 @@ table thead th { background: #f8fafc; }
 | 技術 | レベル | メモ |
 |---|---:|---|
 | C++ / MFC | ★★★★★ | パッケージ製品の改修業務で使用 |
+| ExcelVBA | ★★★★☆ | シミュレーションソフト、入力チェックツール作成 |
 | PHP / Laravel | ★★★★★ | Webキャンペーンサイトの新規作成等 |
-| JavaScript(ES) | ★★★★☆ | フロント改善、軽いUI実装 |
+| JavaScript(ES) | ★★★☆☆ | フロント改善、軽いUI実装 |
 | C＃ / ASP.Net | ★★☆☆☆ | 既存基幹の保守・機能追加 |
 | COBOL | ★★☆☆☆ | 既存資産の解析・改修経験 |
 
@@ -63,10 +64,10 @@ table thead th { background: #f8fafc; }
 |---|---:|---|
 | SQLServer / SQL | ★★★★☆ | C++/MFC と合わせパッケージ改修で使用 |
 | Oracle / SQL | ★★☆☆☆ | SQLチューニング、バッチ、運用 |
-| MySQL / SQL | ★★★☆☆ | Laravel と合わせた運用 |
-| Docker / Compose | ★★★★☆ | ローカル・検証環境の再現性担保 |
-| GitHub| ★★★☆☆ | Lint/Testの自動化・Pagesデプロイ |
-| Linux| ★★★★☆ | Docker環境、AWS環境で使用 |
+| MySQL / SQL | ★★★★☆ | Laravel と合わせた運用 |
+| Docker / Compose | ★★★☆☆ | ローカル・検証環境の再現性担保 |
+| GitHub| ★★★★☆ | ソースの差分管理で使用 |
+| Linux| ★★★☆☆ | Docker環境、AWS環境で使用 |
 | AWS / EC2 | ★★★☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
 | AWS / RDS | ★★★☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
 | AWS / S3 | ★★★☆☆ | Laravelを用いたキャンペーンサイトの構築に使用 |
